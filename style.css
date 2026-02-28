@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #1e1e2f;
+  color: white;
+}
+
+#tablero {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.tarjeta {
+  background: #444;
+  height: 100px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 12px;
+  text-align: center;
+  padding: 5px;
+}
+
+.volteada {
+  background: white;
+  color: black;
+}
+
+img {
+  max-width: 80px;
+}
